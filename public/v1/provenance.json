@@ -3,5 +3,5 @@
   "methodology": "conservative_abstract_interpretation",
   "evm_opcodes_version": "cancun",
   "merkle_algorithm": "sha256",
-  "generated_at_utc": "2026-12-08T18:40:51.328346+00:00"
+  "generated_at_utc": "2026-12-09T11:36:50.729144+00:00"
 }
