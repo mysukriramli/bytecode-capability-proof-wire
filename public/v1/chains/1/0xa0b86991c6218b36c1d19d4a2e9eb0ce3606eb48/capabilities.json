@@ -1,3 +1,26 @@
 {
-  "capabilities": []
+  "capabilities": [
+    {
+      "selector": "internal/dispatch",
+      "operation": "dynamic_delegatecall",
+      "guard_type": "runtime_computed",
+      "guard_detail": "unresolved_target",
+      "effects": [
+        "code_execution_in_context"
+      ],
+      "confidence": "possible",
+      "pc_range": "1680-1681"
+    },
+    {
+      "selector": "state_write",
+      "operation": "storage_mutation",
+      "guard_type": "internal_guard",
+      "guard_detail": "sstore_executed",
+      "effects": [
+        "storage_slot_change"
+      ],
+      "confidence": "verified",
+      "pc_range": "2175-2176"
+    }
+  ]
 }

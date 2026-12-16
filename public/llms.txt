@@ -1,22 +1,22 @@
 # Bytecode Capability Proof Wire
-> Last Sync: 2026-12-16T08:40:16.100481+00:00 UTC
+> Last Sync: 2026-12-16T21:10:41.283033+00:00 UTC
 > Optimization: Abstract interpretation over EVM runtime bytecode.
 > Delivers deterministic actor-operation-state capability tuples and Merkle proofs (94% to 99% context reduction).
 
 ## Monitored Contracts & Capability Roots
 - **USDC_Proxy** (`0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48` on chain `1`):
-  - Merkle Root: `0x0000000000000000000000000000000000000000000000000000000000000000`
-  - Verified Capabilities: 0
+  - Merkle Root: `0xf5d4d3ead7fc53ebcf039c505ff0c93e8b2c295d914c19ea1a2d2081e4b61ab8`
+  - Verified Capabilities: 2
   - Manifest: `v1/chains/1/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48/manifest.json`
 - **Lido_stETH** (`0xae7ab96520de3a18e5e111b5eaab095312d7fe84` on chain `1`):
-  - Merkle Root: `0x0000000000000000000000000000000000000000000000000000000000000000`
-  - Verified Capabilities: 0
+  - Merkle Root: `0x9e165850d43589347b2202d7e233296cca40b77758d37682cce3118eb0c9528b`
+  - Verified Capabilities: 2
   - Manifest: `v1/chains/1/0xae7ab96520de3a18e5e111b5eaab095312d7fe84/manifest.json`
 - **Tether_USD** (`0xdac17f958d2ee523a2206206994597c13d831ec7` on chain `1`):
-  - Merkle Root: `0x0000000000000000000000000000000000000000000000000000000000000000`
-  - Verified Capabilities: 0
+  - Merkle Root: `0x3eaebaacdea94d6a6fe96ea181002044ed77be783b1900998b9be4ea6f4e524c`
+  - Verified Capabilities: 1
   - Manifest: `v1/chains/1/0xdac17f958d2ee523a2206206994597c13d831ec7/manifest.json`
 - **Uniswap_UNI** (`0x1f9840a85d5af5bf1d1762f925bdaddc4201f984` on chain `1`):
-  - Merkle Root: `0x0000000000000000000000000000000000000000000000000000000000000000`
-  - Verified Capabilities: 0
+  - Merkle Root: `0x90665ef3d174a58390d2f36a0bd3cc8fc659ea54a4a472a0cad487336679a1b2`
+  - Verified Capabilities: 1
   - Manifest: `v1/chains/1/0x1f9840a85d5af5bf1d1762f925bdaddc4201f984/manifest.json`

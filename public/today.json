@@ -1,35 +1,35 @@
 {
   "date": "2026-12-16",
-  "updated_at_utc": "2026-12-16T08:40:16.100481+00:00",
+  "updated_at_utc": "2026-12-16T21:10:41.283033+00:00",
   "inspected_contracts_count": 4,
   "contracts": [
     {
       "chain_id": 1,
       "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
       "name": "USDC_Proxy",
-      "capabilities_count": 0,
-      "merkle_root": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      "capabilities_count": 2,
+      "merkle_root": "0xf5d4d3ead7fc53ebcf039c505ff0c93e8b2c295d914c19ea1a2d2081e4b61ab8"
     },
     {
       "chain_id": 1,
       "address": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
       "name": "Lido_stETH",
-      "capabilities_count": 0,
-      "merkle_root": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      "capabilities_count": 2,
+      "merkle_root": "0x9e165850d43589347b2202d7e233296cca40b77758d37682cce3118eb0c9528b"
     },
     {
       "chain_id": 1,
       "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
       "name": "Tether_USD",
-      "capabilities_count": 0,
-      "merkle_root": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      "capabilities_count": 1,
+      "merkle_root": "0x3eaebaacdea94d6a6fe96ea181002044ed77be783b1900998b9be4ea6f4e524c"
     },
     {
       "chain_id": 1,
       "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
       "name": "Uniswap_UNI",
-      "capabilities_count": 0,
-      "merkle_root": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      "capabilities_count": 1,
+      "merkle_root": "0x90665ef3d174a58390d2f36a0bd3cc8fc659ea54a4a472a0cad487336679a1b2"
     }
   ]
 }

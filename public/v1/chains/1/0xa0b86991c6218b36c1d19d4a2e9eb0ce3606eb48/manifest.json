@@ -3,6 +3,6 @@
   "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
   "contract_name": "USDC_Proxy",
   "proxy_standard": "NONE",
-  "merkle_root": "0x0000000000000000000000000000000000000000000000000000000000000000",
-  "updated_at_utc": "2026-12-16T08:40:16.100481+00:00"
+  "merkle_root": "0xf5d4d3ead7fc53ebcf039c505ff0c93e8b2c295d914c19ea1a2d2081e4b61ab8",
+  "updated_at_utc": "2026-12-16T21:10:41.283033+00:00"
 }

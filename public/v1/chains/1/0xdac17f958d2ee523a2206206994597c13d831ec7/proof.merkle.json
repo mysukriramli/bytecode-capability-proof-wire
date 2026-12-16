@@ -1,7 +1,9 @@
 {
   "chain_id": 1,
   "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
-  "merkle_root": "0x0000000000000000000000000000000000000000000000000000000000000000",
-  "leaf_count": 0,
-  "leaves": []
+  "merkle_root": "0x3eaebaacdea94d6a6fe96ea181002044ed77be783b1900998b9be4ea6f4e524c",
+  "leaf_count": 1,
+  "leaves": [
+    "3eaebaacdea94d6a6fe96ea181002044ed77be783b1900998b9be4ea6f4e524c"
+  ]
 }

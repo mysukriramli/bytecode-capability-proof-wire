@@ -1,3 +1,15 @@
 {
-  "capabilities": []
+  "capabilities": [
+    {
+      "selector": "state_write",
+      "operation": "storage_mutation",
+      "guard_type": "internal_guard",
+      "guard_detail": "sstore_executed",
+      "effects": [
+        "storage_slot_change"
+      ],
+      "confidence": "verified",
+      "pc_range": "7813-7814"
+    }
+  ]
 }
