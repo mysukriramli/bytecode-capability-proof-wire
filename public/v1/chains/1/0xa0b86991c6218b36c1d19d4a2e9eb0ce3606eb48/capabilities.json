@@ -9,7 +9,7 @@
         "storage_slot_change"
       ],
       "confidence": "verified",
-      "pc_range": "2119-2120"
+      "pc_range": "2175-2176"
     },
     {
       "selector": "internal/dispatch",
