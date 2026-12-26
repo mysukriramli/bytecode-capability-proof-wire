@@ -1,17 +1,6 @@
 {
   "capabilities": [
     {
-      "selector": "state_write",
-      "operation": "storage_mutation",
-      "guard_type": "internal_guard",
-      "guard_detail": "sstore_executed",
-      "effects": [
-        "storage_slot_change"
-      ],
-      "confidence": "verified",
-      "pc_range": "989-990"
-    },
-    {
       "selector": "internal/dispatch",
       "operation": "dynamic_delegatecall",
       "guard_type": "runtime_computed",
@@ -21,6 +10,17 @@
       ],
       "confidence": "possible",
       "pc_range": "547-548"
+    },
+    {
+      "selector": "state_write",
+      "operation": "storage_mutation",
+      "guard_type": "internal_guard",
+      "guard_detail": "sstore_executed",
+      "effects": [
+        "storage_slot_change"
+      ],
+      "confidence": "verified",
+      "pc_range": "985-986"
     }
   ]
 }
